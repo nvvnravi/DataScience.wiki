@@ -1,3 +1,9 @@
+This repository contains 3 data science related projects. Two programs written in R and one using python,Tensorflow & Keras.
+
+***
+
+1. Python project details
+
 The X-Ray Image classification Project
 Problem Statement
 
@@ -26,4 +32,10 @@ datasets one is 5.4 G and the other is 1.2 G. This project was done on the 1.2G 
 Chest X-ray images (anterior-posterior) were selected from retrospective cohorts of pediatric patients of one to five years old from Guangzhou Women and Children’s Medical Center, Guangzhou. All chest X-ray imaging was performed as part of patients’ routine clinical care.
 
 The dataset is organized into 3 folders (train, test, val) and contains subfolders for each image category (Pneumonia/Normal). There are 5,863 X-Ray images (JPEG) and 2 categories (Pneumonia/Normal). The training and test are used to train the model. Model prediction is done using both the Test and Validation data.
+
+2. R Project on wine classification using Machine learning techniques of supervised and unsupervised learning
+
+3. Income classification using :
+univariate and unsupervised analysis - Logistic regression, Random Forest , SVM & KNN model.
+evaluate variable importance using SVM
 
